@@ -2,46 +2,484 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>رحلة في النصوص | الصف الحادي عشر</title>
-<style>
-:root{--green:#145b3a;--deep:#103d2c;--gold:#e6a23c;--cream:#fbf8f0;--ink:#20332b;--muted:#6d7b73;--line:#e7e5dc;--white:#fff;--red:#b94b43;--shadow:0 12px 32px #183d2b12}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}button{font:inherit;cursor:pointer}a{color:inherit}.hero{background:radial-gradient(circle at 85% 15%,#26734c 0,transparent 32%),linear-gradient(130deg,#103d2c,#145b3a 65%,#1c7149);color:white;padding:34px 22px 30px;position:relative;overflow:hidden}.hero:after{content:'✦';position:absolute;left:7%;top:8%;font-size:130px;color:#ffffff12}.wrap{max-width:1120px;margin:auto}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#e8d4a6;font-size:13px}.brand{font-weight:bold;letter-spacing:.3px}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:30px 0 10px}.hero p{color:#e6eee8;max-width:650px;margin:0}.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.stat{border:1px solid #ffffff35;background:#ffffff12;border-radius:14px;padding:8px 14px;font-size:13px}.layout{display:grid;grid-template-columns:260px 1fr;gap:22px;margin:24px auto;padding:0 18px}.sidebar,.panel,.unit-card,.lesson-card{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.sidebar{padding:18px;height:max-content;position:sticky;top:15px}.sidebar h3{margin:0 0 12px;font-size:16px}.navbtn{display:flex;width:100%;text-align:right;align-items:center;gap:10px;padding:10px;border:0;border-radius:12px;background:transparent;color:var(--ink);margin:4px 0}.navbtn:hover,.navbtn.active{background:#edf5ef;color:var(--green);font-weight:bold}.navbtn span:first-child{background:#f3ead8;color:#875c1e;width:29px;height:29px;display:grid;place-items:center;border-radius:9px}.content{min-width:0}.welcome{padding:24px;margin-bottom:18px}.eyebrow{color:#a16b1d;font-weight:bold;font-size:13px}.welcome h2{margin:5px 0 8px;font-size:26px}.muted{color:var(--muted)}.unit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.unit-card{padding:18px;transition:.2s;cursor:pointer}.unit-card:hover{transform:translateY(-3px);border-color:#b6cdbd}.unit-no{color:#a16b1d;font-size:12px;font-weight:bold}.unit-card h3{margin:6px 0;font-size:19px;color:var(--deep)}.unit-card p{margin:0;color:var(--muted);font-size:13px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.tag{font-size:11px;background:#f3f5f1;border-radius:20px;padding:3px 9px;color:#52645a}.panel{padding:22px;margin-bottom:18px}.panel h2,.panel h3{margin-top:0}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:11px;padding:9px 15px;background:var(--green);color:white;font-weight:bold}.btn.secondary{background:#edf4ef;color:var(--green)}.btn.gold{background:#f5e7ca;color:#795117}.btn:disabled{opacity:.45;cursor:not-allowed}.lesson-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.lesson-card{padding:15px;box-shadow:none;cursor:pointer}.lesson-card h4{margin:0 0 5px}.lesson-card p{margin:0;color:var(--muted);font-size:13px}.callout{background:#f3f7f2;border-right:4px solid var(--green);padding:13px 15px;border-radius:10px;margin:14px 0}.quote{background:#fff9ed;border:1px solid #f0dfbd;padding:14px;border-radius:12px;font-size:18px}.flash-wrap{perspective:1000px;max-width:560px;margin:16px auto}.flash{height:190px;position:relative;transform-style:preserve-3d;transition:transform .55s;cursor:pointer}.flash.flipped{transform:rotateY(180deg)}.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;border:1px solid #e8dfca;background:#fffaf0;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px;font-size:20px;font-weight:bold}.face.back{transform:rotateY(180deg);background:#edf5ef;border-color:#cfe0d2;color:#164a32;font-size:17px}.flash-controls{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}.progress{height:8px;background:#edf0eb;border-radius:20px;overflow:hidden;margin:12px 0}.progress>i{display:block;height:100%;background:var(--gold);width:0;transition:.3s}.question{border:1px solid var(--line);padding:16px;border-radius:14px;margin:12px 0}.options{display:grid;gap:8px;margin-top:12px}.opt{border:1px solid var(--line);border-radius:10px;background:white;text-align:right;padding:10px 13px}.opt:hover{border-color:#9ab8a3}.opt.selected{border-color:var(--green);background:#eff7f0}.feedback{padding:10px 13px;border-radius:10px;margin-top:10px;font-size:14px;display:none}.feedback.good{display:block;background:#eaf6ed;color:#1e6338}.feedback.bad{display:block;background:#fff0ed;color:#963b31}.sim{background:#f7f8f4;border:1px solid var(--line);border-radius:16px;padding:17px;margin:14px 0}.simrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.bar{height:20px;background:#e5e9e2;border-radius:20px;overflow:hidden;flex:1;min-width:130px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e9b65c,#1b7147);transition:.35s}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}.node{padding:10px 13px;background:white;border:1px solid #cbd9ce;border-radius:12px;text-align:center}.arrow{color:#ad7a2e;font-size:22px}.result{background:#edf5ef;border-radius:16px;padding:20px;text-align:center}.result strong{font-size:38px;color:var(--green)}.hidden{display:none!important}.footer{text-align:center;color:#829087;font-size:12px;padding:22px}.pill{display:inline-block;padding:4px 9px;border-radius:20px;background:#f5ead4;color:#805b20;font-size:12px}
-@media(max-width:800px){.layout{grid-template-columns:1fr}.sidebar{position:static}.sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.unit-grid,.lesson-list{grid-template-columns:1fr}.hero{padding:25px 18px}.panel{padding:17px}}
-</style></head>
+<meta name="description" content="المكتبة التفاعلية من منصة دروس أون لاين - تعلّم بذكاء وتقدّم بثقة">
+<title>المكتبة التفاعلية | منصة دروس أون لاين</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
 <body>
-<header class="hero"><div class="wrap"><div class="topline"><div class="brand">دروس أون لاين · اللغة العربية</div><div>الصف الحادي عشر الأكاديمي · الفصل الدراسي الأول</div></div><h1>رحلتك التفاعلية<br>في عالم النصوص</h1><p>افهم النص، اكتشف جماله، راجع مفرداته، واختبر فهمك خطوةً خطوة. تعلّم من المادة المقررة وتدرّب عليها بطريقة تفاعلية.</p><div class="hero-stats"><div class="stat">٥ وحدات تعليمية</div><div class="stat">بطاقات مراجعة تفاعلية</div><div class="stat">تدريبات واختبار ختامي</div></div></div></header>
-<div class="layout wrap"><aside class="sidebar"><h3>مسار التعلّم</h3><nav id="nav"><button class="navbtn active" data-view="home"><span>⌂</span> الرئيسية</button><button class="navbtn" data-view="unit0"><span>١</span> القيم الإنسانية</button><button class="navbtn" data-view="unit1"><span>٢</span> في حب الوطن</button><button class="navbtn" data-view="unit2"><span>٣</span> أمراض العصر</button><button class="navbtn" data-view="unit3"><span>٤</span> الإعلام الرقمي</button><button class="navbtn" data-view="unit4"><span>٥</span> الأدب الواقعي</button><button class="navbtn" data-view="flash"><span>★</span> بطاقات المراجعة</button><button class="navbtn" data-view="quiz"><span>✓</span> الاختبار النهائي</button></nav><div class="callout" style="font-size:12px;margin-top:18px">تذكّر: اقرأ الشرح أولاً، ثم جرّب النشاط، وبعدها اختبر نفسك.</div></aside>
-<main class="content" id="main">
-<section id="home" class="view"><div class="panel welcome"><div class="eyebrow">مرحباً بك في مساحة التعلّم</div><h2>ابدأ من الوحدة التي تريدها</h2><p class="muted">تتضمن كل وحدة خلاصة لأبرز الأفكار الواردة في الملف، ومفردات أساسية، ونشاطاً تفاعلياً، وأسئلة تدريبية مع تفسير الإجابة.</p></div><div class="unit-grid" id="unitGrid"></div><div class="panel" style="margin-top:18px"><div class="section-head"><h3>كيف تستخدم الموقع؟</h3><span class="pill">خطوات بسيطة</span></div><div class="flow"><div class="node">اقرأ الشرح</div><div class="arrow">←</div><div class="node">استكشف النشاط</div><div class="arrow">←</div><div class="node">راجع البطاقات</div><div class="arrow">←</div><div class="node">أجب عن الأسئلة</div></div></div></section>
-<div id="unitViews"></div>
-<section id="flash" class="view hidden"><div class="panel"><div class="section-head"><div><div class="eyebrow">تثبيت المعلومات</div><h2>بطاقات المراجعة</h2></div><span class="pill" id="flashCount"></span></div><p class="muted">اضغط البطاقة لقلبها وإظهار الإجابة. استخدم الأسهم للتنقل بين البطاقات.</p><div class="progress"><i id="flashProgress"></i></div><div class="flash-wrap"><div class="flash" id="flashCard"><div class="face" id="flashFront"></div><div class="face back" id="flashBack"></div></div></div><div class="flash-controls"><button class="btn secondary" id="prevFlash">السابق</button><button class="btn gold" id="flipFlash">اقلب البطاقة</button><button class="btn" id="nextFlash">التالي</button></div></div></section>
-<section id="quiz" class="view hidden"><div class="panel"><div class="eyebrow">قياس التقدم</div><h2>الاختبار النهائي</h2><p class="muted">اختبار شامل من محتوى الوحدات الخمس. اختر إجابة واحدة لكل سؤال، وستظهر لك النتيجة والموضوعات التي يُستحسن مراجعتها.</p><div id="quizArea"></div></div></section>
-</main></div><div class="footer">موقع تعليمي تفاعلي مبني على ملف «الاتقان في اللغة العربية – الفصل الدراسي الأول» المرفق.</div>
-<script>
-const units=[
-{title:'من القيم الإنسانية في القرآن الكريم',short:'القيم الإنسانية',desc:'الإنفاق، وأداء الأمانات، والعدل، والتفكر في آيات الكون، والتكافل والاعتدال.',topics:['الإنفاق في سبيل الله','أداء الأمانات والعدل','التفكر في خلق الله','التكافل والنهي عن التبذير','الدفع بالتي هي أحسن'],summary:'تعرض الوحدة منظومة من القيم الإنسانية والأخلاقية، ومنها العدل والرحمة والتكافل والتوازن، وتهدف إلى تهذيب السلوك الإنساني وبناء مجتمع قائم على حفظ الكرامة والصلاح.',points:[['الإنفاق','يضاعف الله أجر المنفق المخلص؛ وضربت الآية مثلاً بحبة أنبتت سبع سنابل في كل سنبلة مئة حبة.'],['الصدقة','يشترط لحفظ أجر الصدقة ألا يتبعها المنّ أو الأذى، والكلمة الطيبة خير من صدقة يتبعها تجريح.'],['الأمانة والعدل','تأمر الآية بأداء الأمانات إلى أهلها والحكم بين الناس بالعدل والإنصاف دون تمييز.'],['الاعتدال','النهي عن البخل والإسراف، والدعوة إلى التوسط في الإنفاق.'],['التسامح','الدفع بالتي هي أحسن، والصبر، من أسباب تحويل العداوة إلى مودة.']],activity:'ضاعف عدد الحبات افتراضياً: تبدأ حبة واحدة، ثم سبع سنابل، في كل سنبلة مئة حبة. لاحظ كيف يوضح المثال معنى مضاعفة الأجر.',sim:'seeds',questions:[['ما الشرط الذي يحفظ أجر الصدقة وفق شرح الآيات؟',['أن يكثر المتصدق من الحديث عنها','ألا يتبعها منّ أو أذى','أن تكون أمام الناس'],1,'لأن الآية والشرح يقرران أن المنّ والأذى يبطلان أجر الصدقة.','الإنفاق والصدقة'],['ما المقصود بأداء الأمانات؟',['رد الحقوق والودائع إلى أصحابها','الحكم بين الناس دون سماعهم','الإكثار من الإنفاق'],0,'أداء الأمانات هو رد الحقوق والودائع المادية والمعنوية إلى أصحابها.','الأمانة والعدل'],['ما الصورة الفنية في تشبيه أجر المنفق بحبة أنبتت سبع سنابل؟',['إبراز عظمة المضاعفة والبركة','إظهار ضياع الأجر','الدلالة على البخل'],0,'الصورة تبرز عظمة مضاعفة الأجر والبركة في العطاء.','الصور الفنية'],['ما الموقف الذي يمثل الاعتدال في الإنفاق؟',['الامتناع عن العطاء دائماً','إنفاق المال كله','التوسط بين البخل والإسراف'],2,'توضح المادة أن المطلوب عدم البخل وعدم الإسراف، بل التوسط.','التكافل والاعتدال']]},
-{title:'في حب الوطن',short:'في حب الوطن',desc:'قصائد وطنية تستحضر معركة الكرامة والشهداء، وتبرز البطولة والتضحية والانتماء.',topics:['قصيدة عبد الرازق البرغوثي','قصيدة حيدر محمود','معاني المفردات','الصور والمحسنات','العاطفة والمقارنة بين الشعراء'],summary:'تتناول الوحدة معاني البطولة والتضحية والانتماء للوطن، وتعرض صوراً شعرية تستحضر معركة الكرامة والشهداء، وتؤكد الاعتزاز بالأردن وشعبه.',points:[['عبد الرازق البرغوثي','تعرض القصيدة معركة الكرامة، وتستحضر ثبات الأردنيين ودفاعهم عن الوطن، وتدعو إلى الاعتبار بزوال الأمم وعدم الاغترار بالقوة.'],['حيدر محمود','تصور القصيدة الكرامة بوصفها معنى متجدداً، وتستحضر الشهداء والبطولة والاعتزاز بالأردن.'],['سادت وبادت','بين الكلمتين طباق يبرز التناقض بين السيادة والزوال، وفيهما جناس ناقص يمنح العبارة جرْساً موسيقياً.'],['العاطفة','تظهر عاطفة الفخر والاعتزاز بالشهداء، إلى جانب الحزن والأسى والاعتبار من تقلبات الزمن.'],['المقارنة','يلتقي الشاعران في التعبير عن البطولة والتضحية والانتماء، وفي تصوير الشهداء أحياء خالدين.']],activity:'رتّب عناصر الصورة الوطنية كما تعرضها الوحدة: الحدث، موقف المدافعين، القيمة التي يبرزها النص.',sim:'patriot',questions:[['ما العاطفة البارزة في البيت الذي يتحدث عن زوال الأمم؟',['الفرح بزوال الحضارات','الحسرة والأسى والاعتبار','السخرية من الوطن'],1,'يذكر شرح البيت عاطفة التحسر والأسى على زوال الأمم، ممزوجة بالاعتبار والاتعاظ.','العاطفة الشعرية'],['ما المحسن البديعي في «سادت وبادت»؟',['طباق وجناس ناقص','سجع فقط','تشبيه تمثيلي'],0,'تذكر المادة وجود الطباق بين السيادة والزوال، والجناس الناقص لتشابه اللفظين واختلاف المعنى.','المحسنات البديعية'],['في ماذا يلتقي الشاعران وفق المقارنة في الملف؟',['وصف الطبيعة فقط','قيم البطولة والتضحية والانتماء للوطن','الحديث عن الغربة'],1,'تؤكد المقارنة أن كليهما عبّر عن البطولة والتضحية والانتماء للوطن.','المقارنة بين الشاعرين'],['ما دلالة تصوير الشهداء أحياء خالدين؟',['التقليل من شأن التضحية','إبراز خلودهم وعظمتهم','وصف مشهد يومي عادي'],1,'توضح المادة أن تصوير الشهداء أحياء يبرز خلودهم وعظمتهم.','الصور الفنية']]},
-{title:'أمراض العصر',short:'أمراض العصر',desc:'نص يناقش الأمراض المعدية وانتقال بعض الأمراض من الحيوان إلى الإنسان وأهمية الوعي.',topics:['الأمراض المعدية','الأمراض المشتركة بين الإنسان والحيوان','أمثلة الأمراض','الفكرة الرئيسة','الوعي والوقاية'],summary:'يناقش النص الأمراض التي تحيط بالإنسان، ويفسر كيف يمكن لجرثومة لا تُرى أن تؤثر في مجتمع كامل، كما يوضح مفهوم المرض المشترك بين الإنسان والحيوان ويورد أمثلة عليه.',points:[['الأمراض المعدية','يشير النص إلى أن بعض الأمراض قد تنتشر وتؤثر في عدد كبير من الناس، رغم أن مسبباتها لا تُرى بالعين المجردة.'],['المرض المشترك','هو المرض الذي ينتقل أو يرتبط بانتقال العدوى بين الحيوان والإنسان.'],['أمثلة وردت في النص','إنفلونزا الخنازير، وإنفلونزا الطيور، وجنون البقر.'],['فكرة النص','لفت الانتباه إلى أخطار الأمراض المعدية والمشتركة، وأهمية فهمها وعدم الاستهانة بها.'],['الوعي','تتضمن إجابات الأنشطة المقترحة نشر الوعي الصحي، والكشف المبكر، ومراقبة انتشار الأمراض.']],activity:'جرّب محاكاة انتشار العدوى: ابدأ بحالة واحدة، ثم زد عدد المخالطين. يوضح الرسم كيف يمكن لانتقال متكرر أن يوسّع دائرة التأثر. المحاكاة توضيحية وليست نموذجاً طبياً.',sim:'spread',questions:[['ما المقصود بالمرض المشترك في النص؟',['مرض يصيب النباتات فقط','مرض يرتبط بانتقال العدوى بين الحيوان والإنسان','مرض لا ينتقل'],1,'النص يشرح المرض المشترك بوصفه مرضاً ذا منشأ حيواني يمكن أن ينتقل إلى الإنسان.','مفهوم المرض المشترك'],['أي مما يأتي ورد مثالاً في النص؟',['إنفلونزا الطيور','الزكام الموسمي','الصداع'],0,'يورد النص إنفلونزا الطيور ضمن أمثلة الأمراض ذات المنشأ الحيواني.','الأمثلة الواردة'],['ما الفكرة التي يلفت إليها النص؟',['أن الأمراض لا تؤثر في المجتمعات','خطورة الأمراض المعدية والمشتركة','أن الجراثيم تُرى دائماً بالعين'],1,'يبدأ النص بالتساؤل عن قدرة شيء لا يُرى على التأثير في مدينة كاملة، تمهيداً لبيان خطورة العدوى.','الفكرة الرئيسة'],['أي إجراء ورد ضمن المقترحات للحد من آثار الجوائح؟',['إهمال الأعراض','الكشف المبكر عن الأمراض','منع تداول المعلومات الصحية'],1,'تتضمن الإجابة المقترحة في الملف الكشف المبكر ومراقبة انتشار الأمراض ونشر الوعي.','الوعي والوقاية']]},
-{title:'الإعلام الرقمي',short:'الإعلام الرقمي',desc:'تطور الإعلام والاتصال، أثر التكنولوجيا، واللغة العربية في وسائل الإعلام.',topics:['تطور وسائل الاتصال','دور الإعلام في المجتمع','الإعلام واللغة العربية','مظاهر الضعف اللغوي','المرونة وغزارة المفردات'],summary:'تعرض الوحدة أثر تطور وسائل الاتصال في المجتمع، وتناقش دور الإعلام في نقل المعلومات والتأثير، كما تتناول أداء اللغة في وسائل الإعلام وضرورة تقديم العربية الفصيحة السائغة.',points:[['تطور الإعلام','يرصد النص انتقال وسائل الاتصال من عصور نقش الأحجار إلى بث الأقمار، وما أحدثه ذلك من تغيرات جوهرية.'],['أثر الإعلام','أصبح الإعلام مؤثراً في المجتمع، ويسهم في نقل المعلومات والتوجيه والتأثير.'],['مظاهر الضعف اللغوي','مزاحمة اللهجات المحلية للفصحى، وكثرة الأخطاء النحوية والصرفية والدلالية، وانتشار المفردات الأجنبية.'],['اللغة العربية','تتميز بالمرونة وغزارة المفردات، بما يتيح خيارات واسعة للتعبير عن الأفكار وتفاصيل الحياة.'],['اللغة الإعلامية','يدعو النص إلى استعمال مستوى فصيح سائغ يوصل مقصود الخطاب دون تكلف.']],activity:'تتبّع مسار الخبر في بيئة الإعلام: من الحدث إلى نقل المعلومة ثم وصولها إلى الجمهور. ثم اختر أي صياغة لغوية أقرب إلى الفصحى السائغة.',sim:'media',questions:[['أي مما يأتي من مظاهر ضعف الأداء اللغوي في الإعلام؟',['مزاحمة اللهجات المحلية للفصحى','غزارة المفردات العربية','وضوح الخطاب'],0,'يذكر النص مزاحمة اللهجات المحلية للفصحى ضمن مظاهر الضعف.','مظاهر الضعف اللغوي'],['ما ميزتان يبرزهما النص للغة العربية؟',['الجمود وقلة المفردات','المرونة وغزارة المفردات','صعوبة التعبير فقط'],1,'يؤكد النص مرونة العربية وغزارة مفرداتها وقدرتها على التعبير.','خصائص اللغة العربية'],['ما المستوى اللغوي الذي يدعو النص إلى اعتماده في الإعلام؟',['لغة متكلفة ومعقدة','الفصيح السائغ المبلغ للمقصود دون تكلف','اللهجات المحلية وحدها'],1,'يشير النص إلى المستوى الفصيح السائغ الذي يبلغ مقصود الخطاب دون تكلف.','اللغة الإعلامية'],['أي مثال ذكره النص للمفردات الأجنبية المتداولة؟',['ترند وهاشتاغ','كتاب وقلم','مدرسة وجامعة'],0,'ورد في النص مثال «ترند» و«هاشتاغ» عند الحديث عن المفردات الأجنبية.','المفردات الأجنبية']]},
-{title:'من الأدب الواقعي',short:'الأدب الواقعي',desc:'نصوص أدبية تقترب من حياة الإنسان ومشكلاته، مع قراءة السرد والشخصيات والأحداث.',topics:['مفهوم الأدب الواقعي','قراءة النص القصصي','الشخصيات والحدث','الحوار والسرد','البناء القصصي'],summary:'تقدم الوحدة نصاً من الأدب الواقعي، وتدرب الطالب على فهم الشخصيات والأحداث والحوار، وربط المواقف الأدبية بالوجود الإنساني والحياة اليومية.',points:[['مفهوم الفن الواقعي','تستهل الوحدة بمقولة تفيد أن العمل الفني الأصيل يعبّر عن شكل من أشكال الوجود الإنساني في العالم.'],['الشخصيات','تُقرأ الشخصيات من خلال أفعالها وحوارها وظروفها، وما تكشفه من أحوال إنسانية.'],['الحدث','تتابع الأحداث يوضح تطور الموقف القصصي وما يطرأ عليه من تغير.'],['الحوار','يكشف الحوار العلاقة بين الشخصيات، ومشاعرها، وما يشغلها من قلق أو تفكير.'],['البناء القصصي','تتضمن أنشطة الوحدة التفكير في إضافة شخصية جديدة قد تغيّر مجرى الأحداث وتؤثر في السرد.']],activity:'رتّب عناصر المشهد القصصي: المكان، الشخصية، الحوار، ثم الحدث الذي يكشفه الحوار. لاحظ كيف تساعد التفاصيل على فهم الحالة الإنسانية.',sim:'story',questions:[['ما الفكرة التي تفتتح بها الوحدة الخامسة؟',['الفن الأصيل يعبر عن شكل من الوجود الإنساني','الشعر لا يرتبط بالحياة','الأدب يقتصر على الخيال'],0,'تبدأ الوحدة بمقولة روجيه غارودي عن تعبير العمل الفني الأصيل عن الوجود الإنساني.','مفهوم الأدب الواقعي'],['ما الذي يكشفه الحوار في النص القصصي؟',['العلاقة بين الشخصيات وما تشعر به','عدد صفحات الكتاب','وزن القصيدة'],0,'الحوار يساعد على فهم الشخصيات وعلاقاتها ومشاعرها والموقف الذي تعيشه.','الحوار'],['ما أثر إضافة شخصية جديدة إلى القصة وفق نشاط الوحدة؟',['قد تغيّر مجرى الأحداث','لا تؤثر في السرد مطلقاً','تحذف جميع الشخصيات'],0,'يذكر النشاط أن الشخصية الجديدة قد تغيّر مجرى الأحداث وتضيف بعداً جديداً للبناء القصصي.','البناء القصصي'],['بماذا ترتبط قراءة الشخصيات في النص؟',['بأسمائها فقط','أفعالها وحوارها وظروفها','بعدد الفقرات'],1,'تُفهم الشخصيات من خلال ما تفعله وتقوله والظروف التي تظهر فيها.','الشخصيات']]}
-];
-const unitsEl=document.getElementById('unitGrid'),unitViews=document.getElementById('unitViews');
-units.forEach((u,i)=>{unitsEl.insertAdjacentHTML('beforeend',`<article class="unit-card" onclick="showView('unit${i}')"><div class="unit-no">الوحدة ${['الأولى','الثانية','الثالثة','الرابعة','الخامسة'][i]}</div><h3>${u.title}</h3><p>${u.desc}</p><div class="tags"><span class="tag">شرح مبسط</span><span class="tag">نشاط تفاعلي</span><span class="tag">تدريب</span></div></article>`);
-unitViews.insertAdjacentHTML('beforeend',`<section id="unit${i}" class="view hidden"><div class="panel"><div class="eyebrow">الوحدة ${['الأولى','الثانية','الثالثة','الرابعة','الخامسة'][i]}</div><h2>${u.title}</h2><p class="muted">${u.desc}</p><div class="callout">${u.summary}</div><h3>محاور الوحدة</h3><div class="lesson-list">${u.points.map((p,j)=>`<div class="lesson-card"><h4>${j+1}. ${p[0]}</h4><p>${p[1]}</p></div>`).join('')}</div><h3 style="margin-top:22px">نشاط تفاعلي</h3><p>${u.activity}</p>${simHTML(u.sim,i)}<h3 style="margin-top:22px">اختبر فهمك</h3><div id="practice${i}"></div><button class="btn secondary" onclick="showView('flash')">انتقل إلى بطاقات المراجعة</button></div></section>`);
-renderPractice(i);
-});
-function simHTML(type,i){if(type==='seeds')return `<div class="sim"><div class="simrow"><b>عدد الحبات الناتجة:</b><strong id="seedVal">١</strong><div class="bar"><i id="seedBar"></i></div><button class="btn" onclick="seedStep()">اعرض المضاعفة</button><button class="btn secondary" onclick="seedReset()">إعادة</button></div><p class="muted" id="seedNote">حبة واحدة تمثل بداية المثال.</p></div>`;
-if(type==='spread')return `<div class="sim"><div class="simrow"><b>عدد الحالات في الجولة:</b><input id="spreadN" type="range" min="1" max="5" value="1" oninput="spreadDraw(this.value)"><b id="spreadVal">١</b></div><div class="flow" id="spreadFlow"></div><p class="muted">رسم توضيحي لفكرة انتقال العدوى واتساع دائرة التأثر، وليس توقعاً طبياً.</p></div>`;
-if(type==='media')return `<div class="sim"><div class="flow"><div class="node">حدث</div><div class="arrow">←</div><div class="node">وسيلة إعلام</div><div class="arrow">←</div><div class="node">معلومة</div><div class="arrow">←</div><div class="node">الجمهور</div></div><div class="callout">اختر الصياغة الأقرب إلى ما يدعو إليه النص:</div><div class="options"><button class="opt" onclick="mediaAnswer(this,false)">صياغة عامية مليئة بالألفاظ الأجنبية</button><button class="opt" onclick="mediaAnswer(this,true)">صياغة فصيحة سائغة واضحة دون تكلف</button></div><div class="feedback" id="mediaFeedback"></div></div>`;
-if(type==='patriot')return `<div class="sim"><div class="flow"><div class="node">معركة الكرامة</div><div class="arrow">←</div><div class="node">الثبات والدفاع</div><div class="arrow">←</div><div class="node">البطولة والتضحية</div><div class="arrow">←</div><div class="node">الانتماء للوطن</div></div><p class="muted">تسلسل يربط الحدث بالقيم التي تبرزها القصائد في الوحدة.</p></div>`;
-return `<div class="sim"><div class="flow" id="storyFlow"><div class="node">المكان</div><div class="arrow">←</div><div class="node">الشخصية</div><div class="arrow">←</div><div class="node">الحوار</div><div class="arrow">←</div><div class="node">تطور الحدث</div></div><p class="muted">تعرّف كيف تتكامل عناصر المشهد في بناء المعنى القصصي.</p><button class="btn secondary" onclick="document.getElementById('storyFlow').append(Object.assign(document.createElement('div'),{className:'node',textContent:'أثر الحدث'}))">أظهر نتيجة الحدث</button></div>`}
-function renderPractice(i){let q=units[i].questions;let root=document.getElementById('practice'+i);root.innerHTML=q.map((x,j)=>`<div class="question"><b>${j+1}. ${x[0]}</b><div class="options">${x[1].map((o,k)=>`<button class="opt" onclick="checkPractice(${i},${j},${k},this)">${['أ','ب','ج','د'][k]}. ${o}</button>`).join('')}</div><div class="feedback" id="fb${i}_${j}"></div></div>`).join('')}
-function checkPractice(i,j,k,el){let q=units[i].questions[j],box=document.getElementById(`fb${i}_${j}`);el.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('selected'));el.classList.add('selected');let ok=k===q[2];box.className='feedback '+(ok?'good':'bad');box.textContent=(ok?'إجابة صحيحة! ':'ليست الإجابة الصحيحة. ')+q[3]}
-let flashcards=[];units.forEach((u,i)=>u.points.forEach(p=>flashcards.push({q:p[0]+' — '+u.short,a:p[1]})));let fi=0;function drawFlash(){let f=flashcards[fi];document.getElementById('flashFront').textContent=f.q;document.getElementById('flashBack').textContent=f.a;document.getElementById('flashCount').textContent=`البطاقة ${fi+1} من ${flashcards.length}`;document.getElementById('flashProgress').style.width=((fi+1)/flashcards.length*100)+'%';document.getElementById('flashCard').classList.remove('flipped')}
-document.getElementById('flashCard').onclick=()=>document.getElementById('flashCard').classList.toggle('flipped');document.getElementById('flipFlash').onclick=()=>document.getElementById('flashCard').classList.toggle('flipped');document.getElementById('prevFlash').onclick=()=>{fi=(fi-1+flashcards.length)%flashcards.length;drawFlash()};document.getElementById('nextFlash').onclick=()=>{fi=(fi+1)%flashcards.length;drawFlash()};drawFlash();
-function showView(id){document.querySelectorAll('.view').forEach(v=>v.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.view===id));window.scrollTo({top:0,behavior:'smooth'})}document.querySelectorAll('.navbtn').forEach(b=>b.onclick=()=>showView(b.dataset.view));
-let seed=1;function seedStep(){seed=seed===1?700:seed===700?700:700;document.getElementById('seedVal').textContent=seed.toLocaleString('ar');document.getElementById('seedBar').style.width='100%';document.getElementById('seedNote').textContent='سبع سنابل × مئة حبة في كل سنبلة = سبعمئة حبة.'}function seedReset(){seed=1;document.getElementById('seedVal').textContent='١';document.getElementById('seedBar').style.width='0';document.getElementById('seedNote').textContent='حبة واحدة تمثل بداية المثال.'}
-function spreadDraw(v){let n=Number(v);document.getElementById('spreadVal').textContent=n.toLocaleString('ar');let root=document.getElementById('spreadFlow');root.innerHTML=Array.from({length:n},(_,i)=>`<div class="node">${i===0?'الحالة الأولى':'حالة مخالطة '+i}</div>`).join('<span class="arrow">←</span>')};spreadDraw(1);function mediaAnswer(el,ok){let f=document.getElementById('mediaFeedback');f.className='feedback '+(ok?'good':'bad');f.textContent=ok?'صحيح؛ النص يدعو إلى الفصيح السائغ الذي يبلغ المقصود دون تكلف.':'راجع فقرة اللغة الإعلامية: المطلوب لغة فصيحة سائغة وواضحة دون تكلف.'}
-const allQ=units.flatMap((u,i)=>u.questions.map(q=>({...q,unit:i})));let quizOrder=[0,4,8,12,16,1,5,9,13,17,2,6,10,14,18];let quizQs=quizOrder.map(i=>allQ[i]).filter(Boolean);let answers={};function renderQuiz(){let root=document.getElementById('quizArea');root.innerHTML=`<div class="progress"><i id="quizProgress" style="width:0"></i></div><div id="quizQuestions">${quizQs.map((q,i)=>`<div class="question"><span class="pill">${q.unit+1===1?'الوحدة الأولى':['','الثانية','الثالثة','الرابعة','الخامسة'][q.unit]}</span><p><b>${i+1}. ${q[0]}</b></p><div class="options">${q[1].map((o,k)=>`<button class="opt" onclick="answerQuiz(${i},${k},this)">${['أ','ب','ج','د'][k]}. ${o}</button>`).join('')}</div></div>`).join('')}</div><button class="btn" onclick="finishQuiz()">اعرض نتيجتي</button><div id="quizResult" style="margin-top:18px"></div>`}function answerQuiz(i,k,el){answers[i]=k;el.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('selected'));el.classList.add('selected');document.getElementById('quizProgress').style.width=(Object.keys(answers).length/quizQs.length*100)+'%'}function finishQuiz(){if(Object.keys(answers).length<quizQs.length){document.getElementById('quizResult').innerHTML='<div class="callout">أجب عن جميع الأسئلة أولاً حتى تظهر نتيجتك.</div>';return}let score=0,weak={};quizQs.forEach((q,i)=>{if(answers[i]===q[2])score++;else weak[q.unit]=(weak[q.unit]||0)+1});let pct=Math.round(score/quizQs.length*100);let names=Object.keys(weak).map(k=>units[Number(k)].short);document.getElementById('quizResult').innerHTML=`<div class="result"><div>نتيجتك</div><strong>${score} / ${quizQs.length}</strong><div>${pct}%</div><p>${pct>=85?'ممتاز! أداء قوي.':pct>=65?'جيد جداً، واصل المراجعة.':'لا بأس، راجع المحاور المقترحة ثم أعد المحاولة.'}</p></div><h3>موضوعات يُنصح بمراجعتها</h3>${names.length?`<ul>${names.map(n=>`<li>${n}</li>`).join('')}</ul>`:'<div class="callout">أحسنت! لم تسجل إجابات خاطئة في هذا الاختبار.</div>'}<button class="btn secondary" onclick="answers={};renderQuiz()">إعادة الاختبار</button>`}
-renderQuiz();
-</script></body></html>
+<div class="topline"></div>
+<header class="header">
+<a class="brand" href="#" aria-label="المكتبة التفاعلية - الصفحة الرئيسية"><span class="mark">م.</span><span><b class="brand-ar">المكتبة <i>التفاعلية</i></b><small>منصة دروس أون لاين</small></span></a>
+<nav id="nav"><a class="active" href="#home">الرئيسية</a><a href="#stages">المراحل الدراسية</a><a href="#features">مميزات المكتبة</a><a href="#about">عن دروس</a></nav>
+<a class="head-btn" href="#main-portals">اختر المكتبة ←</a><button class="menu" aria-label="القائمة">☰</button>
+</header>
+<div class="page-navigation" id="page-navigation" hidden>
+  <button type="button" id="page-back" class="page-back-button">→ رجوع خطوة للوراء</button>
+  <span id="page-breadcrumb">الرئيسية</span>
+</div>
+
+<aside class="section-side-nav full-library-nav" id="section-side-nav" aria-label="التنقل السريع في المكتبة">
+  <button type="button" class="quick-nav-toggle" id="quick-nav-toggle" aria-expanded="false" aria-controls="quick-nav-content"><span class="quick-nav-toggle-icon">☰</span><span class="quick-nav-toggle-label">التنقل السريع</span></button>
+  <div class="quick-nav-content" id="quick-nav-content">
+  <div class="side-nav-group">
+    <button type="button" class="side-nav-stage" data-nav-stage="المرحلة الأساسية" aria-expanded="false">المرحلة الأساسية</button>
+    <div class="side-nav-children">
+      <button type="button" class="side-nav-sub" data-nav-sub="المرحلة الأساسية|الدروس التفاعلية">الدروس التفاعلية</button>
+      <div class="side-nav-leaves">
+        <button type="button" data-nav-grade="1">الأول الابتدائي</button><button type="button" data-nav-grade="2">الثاني الابتدائي</button>
+        <button type="button" data-nav-grade="3">الثالث الابتدائي</button><button type="button" data-nav-grade="4">الرابع الابتدائي</button>
+        <button type="button" data-nav-grade="5">الخامس الابتدائي</button><button type="button" data-nav-grade="6">السادس الابتدائي</button>
+        <button type="button" data-nav-grade="7">السابع الأساسي</button><button type="button" data-nav-grade="8">الثامن الأساسي</button>
+        <button type="button" data-nav-grade="9">التاسع الأساسي</button><button type="button" data-nav-grade="10">العاشر الأساسي</button>
+      </div>
+      <button type="button" class="side-nav-sub" data-nav-sub="المرحلة الأساسية|بنوك الأسئلة">بنوك الأسئلة</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="المرحلة الأساسية|الكتب المدرسية">الكتب المدرسية</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="المرحلة الأساسية|أوراق العمل">أوراق العمل</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="المرحلة الأساسية|حجز حصص تفاعلية">حجز حصص تفاعلية</button>\n      <button type="button" class="side-nav-sub" data-nav-sub="المرحلة الأساسية|تصحيح التعبير">تصحيح التعبير</button>
+    </div>
+  </div>
+  <div class="side-nav-group">
+    <button type="button" class="side-nav-stage" data-nav-stage="الأول الثانوي" aria-expanded="false">الأول الثانوي</button>
+    <div class="side-nav-children">
+      <button type="button" class="side-nav-sub" data-nav-sub="الأول الثانوي|الدروس التفاعلية">الدروس التفاعلية</button>
+      <div class="side-nav-leaves">
+        <button type="button" data-nav-first-subject="اللغة العربية">اللغة العربية</button>
+        <button type="button" data-nav-first-subject="اللغة الإنجليزية">اللغة الإنجليزية</button>
+        <button type="button" data-nav-first-subject="الرياضيات">الرياضيات</button>
+        <button type="button" data-nav-first-subject="التربية الإسلامية">التربية الإسلامية</button>
+        <button type="button" data-nav-first-subject="تاريخ الأردن">تاريخ الأردن</button>
+      </div>
+      <button type="button" class="side-nav-sub" data-nav-sub="الأول الثانوي|بنوك الأسئلة">بنوك الأسئلة</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="الأول الثانوي|الكتب المدرسية">الكتب المدرسية</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="الأول الثانوي|أوراق العمل">أوراق العمل</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="الأول الثانوي|حجز حصص تفاعلية">حجز حصص تفاعلية</button>\n      <button type="button" class="side-nav-sub" data-nav-sub="الأول الثانوي|تصحيح التعبير">تصحيح التعبير</button>
+    </div>
+  </div>
+  <div class="side-nav-group">
+    <button type="button" class="side-nav-stage" data-nav-stage="الثاني الثانوي" aria-expanded="false">الثاني الثانوي</button>
+    <div class="side-nav-children">
+      <button type="button" class="side-nav-sub" data-nav-sub="الثاني الثانوي|الدروس التفاعلية">الدروس التفاعلية</button>
+      <div class="side-nav-leaves">
+        <button type="button" data-nav-second-subject="اللغة العربية المتقدم">اللغة العربية المتقدم</button>
+        <button type="button" data-nav-second-subject="اللغة الإنجليزية المتقدم">اللغة الإنجليزية المتقدم</button>
+        <button type="button" data-nav-second-subject="الرياضيات المتقدم">الرياضيات المتقدم</button>
+        <button type="button" data-nav-second-subject="الفيزياء المتقدم">الفيزياء المتقدم</button>
+        <button type="button" data-nav-second-subject="الكيمياء المتقدم">الكيمياء المتقدم</button>
+        <button type="button" data-nav-second-subject="الأحياء المتقدم">الأحياء المتقدم</button>
+        <button type="button" data-nav-second-subject="الثقافة المالية">الثقافة المالية</button>
+        <button type="button" data-nav-second-subject="علم النفس والاجتماع">علم النفس والاجتماع</button>
+        <button type="button" data-nav-second-subject="الفلسفة">الفلسفة</button>
+        <button type="button" data-nav-second-subject="علوم الأرض">علوم الأرض</button>
+        <button type="button" data-nav-second-subject="التربية الإسلامية المتقدم">التربية الإسلامية المتقدم</button>
+        <button type="button" data-nav-second-subject="تاريخ العرب والعالم">تاريخ العرب والعالم</button>
+      </div>
+      <button type="button" class="side-nav-sub" data-nav-sub="الثاني الثانوي|بنوك الأسئلة">بنوك الأسئلة</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="الثاني الثانوي|الكتب المدرسية">الكتب المدرسية</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="الثاني الثانوي|أوراق العمل">أوراق العمل</button>
+      <button type="button" class="side-nav-sub" data-nav-sub="الثاني الثانوي|حجز حصص تفاعلية">حجز حصص تفاعلية</button>\n      <button type="button" class="side-nav-sub" data-nav-sub="الثاني الثانوي|تصحيح التعبير">تصحيح التعبير</button>
+    </div>
+  </div>
+  <div class="teacher-quick-nav" id="teacher-quick-nav" aria-label="التنقل السريع لمكتبة المعلم">
+    <div class="teacher-quick-nav-title">مكتبة المعلم</div>
+    <button type="button" class="teacher-quick-nav-item" data-teacher-quick-home>🏠 <span>الرئيسية</span></button>
+    <div class="teacher-quick-nav-group">
+      <strong>مكتبة الموارد التعليمية</strong>
+      <button type="button" data-teacher-quick-resource="التحاضير والخطط اليومية">التحاضير والخطط اليومية</button>
+      <button type="button" data-teacher-quick-resource="الخطط الفصلية والسنوية">الخطط الفصلية والسنوية</button>
+      <button type="button" data-teacher-quick-resource="أوراق العمل">أوراق العمل</button>
+      <button type="button" data-teacher-quick-resource="بنوك الأسئلة والاختبارات">بنوك الأسئلة والاختبارات</button>
+      <button type="button" data-teacher-quick-resource="الكتب والأدلة المدرسية">الكتب والأدلة المدرسية</button>
+      <button type="button" data-teacher-quick-resource="العروض التقديمية">العروض التقديمية</button>
+      <button type="button" data-teacher-quick-resource="الدروس والأنشطة التفاعلية">الدروس والأنشطة التفاعلية</button>
+      <button type="button" data-teacher-quick-resource="استراتيجيات التدريس">استراتيجيات التدريس</button>
+    </div>
+    <div class="teacher-quick-nav-group">
+      <strong>مساحة عملي الخاصة</strong>
+      <button type="button" data-teacher-quick-workspace="ملفاتي التعليمية">ملفاتي التعليمية</button>
+      <button type="button" data-teacher-quick-workspace="خططي وتحضيراتي">خططي وتحضيراتي</button>
+      <button type="button" data-teacher-quick-workspace="دروسي">دروسي</button>
+      <button type="button" data-teacher-quick-workspace="ملاحظاتي ومهامي">ملاحظاتي ومهامي</button>
+    </div>
+  </div>
+</div>
+</aside>
+
+<main id="home">
+<section class="main-portals" id="main-portals">
+  <div class="portal-heading"><span>منصة دروس أون لاين</span><h1>المكتبة <b>التفاعلية</b></h1><p>اختر مساحة العمل المناسبة لك للبدء.</p></div>
+  <div class="portal-grid">
+    <button type="button" class="portal-card student-portal" id="open-student-library"><span class="portal-icon">🎓</span><small>للتعلّم والمراجعة</small><strong>مكتبة الطالب</strong><p>المراحل الدراسية، المواد، المعلمون، الدروس والموارد التعليمية.</p><b>دخول إلى مكتبة الطالب ←</b></button>
+    <button type="button" class="portal-card teacher-portal" id="open-teacher-library"><span class="portal-icon">📚</span><small>للتدريس والتحضير والتنظيم</small><strong>مكتبة المعلم</strong><p>موارد تعليمية جاهزة ومساحة عمل لتنظيم ملفاتك وخططك ودروسك.</p><b>دخول إلى مكتبة المعلم ←</b></button>
+  </div>
+</section>
+<section class="hero" hidden>
+<div class="hero-copy">
+<div class="eyebrow">✦ من منصة دروس أون لاين</div>
+<h1 class="hero-title">المكتبة <span>التفاعلية</span></h1>
+<h2 class="hero-subtitle">رحلتك نحو التفوّق تبدأ من هنا</h2>
+<p>تعلّم بطريقة مختلفة؛ دروس منظّمة، شرح واضح، وتدريبات تفاعلية تساعدك على الفهم والتقدّم خطوة بخطوة.</p>
+<div class="actions"><a class="gold-btn" href="#stages">استكشف المراحل <b>←</b></a><a class="plain-link" href="#features">اكتشف المميزات ↙</a></div>
+<div class="proof"><span class="proof-star">✦</span><span><b>تعلّم على طريقتك</b><small>محتوى مرتب وتجربة سهلة</small></span><span class="vline"></span><span><b>منصة دروس أون لاين</b><small>معك في كل خطوة</small></span></div>
+</div>
+<div class="visual">
+<div class="float f1">✓ <span><b>تقدّم بثبات</b><small>درس بعد درس</small></span></div>
+<div class="mock">
+<div class="mock-top"><b>D.</b><span>● تعلّم تفاعلي</span></div>
+<div class="books"><div class="book back">المعرفة</div><div class="book mid">التعلّم</div><div class="book front">التميّز<br><strong>✦</strong></div></div>
+<div class="mock-bottom">خطوة اليوم تصنع فرق الغد <b>01 / 03</b></div>
+</div>
+<div class="float f2">✧ <span><b>معرفة تصنع الفرق</b><small>تجربة تعليمية متكاملة</small></span></div>
+</div>
+<div class="hero-foot">01 ━━━━━ التعليم التفاعلي يبدأ بخطوة</div>
+</section>
+<section class="section" id="stages" hidden>
+<div class="section-head"><div><label>ابدأ رحلتك</label><h2>اختر مرحلتك <span>الدراسية</span></h2></div><p>اختر المرحلة المناسبة لك، واستكشف المواد والدروس المتاحة في مكتبتك التعليمية.</p></div>
+<div class="stages">
+<a href="#" class="stage" data-stage="المرحلة الأساسية"><small>01</small><div class="symbol">✦</div><label>مرحلتك الأولى</label><h3>المرحلة الأساسية</h3><p>أساس متين لمستقبل مليء بالإنجاز.</p><b class="arrow">←</b></a>
+<a href="#" class="stage featured" data-stage="الأول الثانوي"><small>02</small><div class="symbol">✧</div><em>ابدأ من هنا</em><label>خطوتك القادمة</label><h3>الأول الثانوي</h3><p>نظّم دراستك، وافهم دروسك بعمق.</p><b class="arrow">←</b></a>
+<a href="#" class="stage" data-stage="الثاني الثانوي"><small>03</small><div class="symbol">◇</div><label>نحو هدفك</label><h3>الثاني الثانوي</h3><p>استعد للاستحقاق بثقة وتميّز.</p><b class="arrow">←</b></a>
+</div><p id="stage-hint" class="hint">اختر إحدى المراحل للانتقال إلى محتواها. سيتم تفعيل صفحات المواد في الجزء التالي.</p>
+</section>
+
+<section class="subsections-section" id="subsections" hidden>
+  <div class="section-head">
+    <div><label>محتوى المرحلة</label><h2 id="selected-stage-title">اختر القسم <span>الفرعي</span></h2></div>
+    <p>اختر نوع المحتوى الذي تريد الوصول إليه داخل هذه المرحلة الدراسية.</p>
+  </div>
+  <div class="subsection-grid">
+    <a class="subsection-card lessons" href="#" data-subsection="الدروس التفاعلية">
+      <span class="sub-icon">✦</span><span class="sub-label">تعلّم وطبّق</span>
+      <h3>الدروس التفاعلية</h3><p>دروس تفاعلية وشرح واختبارات قصيرة وبطاقات مراجعة.</p><b>←</b>
+    </a>
+    <a class="subsection-card questions" href="#" data-subsection="بنوك الأسئلة">
+      <span class="sub-icon">▤</span><span class="sub-label">تدرّب واختبر نفسك</span>
+      <h3>بنوك الأسئلة</h3><p>تدريبات وأسئلة متنوعة تساعدك على قياس فهمك.</p><b>←</b>
+    </a>
+    <a class="subsection-card books" href="#" data-subsection="الكتب المدرسية">
+      <span class="sub-icon">▧</span><span class="sub-label">مصادرك الدراسية</span>
+      <h3>الكتب المدرسية</h3><p>الكتب والمراجع المدرسية الخاصة بالمرحلة.</p><b>←</b>
+    </a>
+    <a class="subsection-card worksheets" href="#" data-subsection="أوراق العمل">
+      <span class="sub-icon">▤</span><span class="sub-label">تدرّب وطبّق</span>
+      <h3>أوراق العمل</h3><p>أوراق وأنشطة تدريبية تساعدك على التطبيق والمراجعة.</p><b>←</b>
+    </a>
+    <a class="subsection-card booking" href="#" data-subsection="حجز حصص تفاعلية">
+      <span class="sub-icon">◷</span><span class="sub-label">تعلّم مباشرة مع معلمك</span>
+      <h3>حجز حصص تفاعلية</h3><p>اختر المعلم والموعد المناسب لحصتك المباشرة عبر Zoom.</p><b>←</b>
+    </a>
+    <a class="subsection-card expression" href="#" data-subsection="تصحيح التعبير">
+      <span class="sub-icon">✎</span><span class="sub-label">اكتب وراجع وطوّر</span>
+      <h3>تصحيح التعبير</h3><p>تدرب على كتابة التعبير وراجع كتابتك واستفد من الملاحظات.</p><b>←</b>
+    </a>
+  </div>
+  <p id="subsection-hint" class="hint" aria-live="polite">اختر أحد الأقسام الفرعية. سيتم بناء محتوى كل قسم في مرحلة مستقلة.</p>
+</section>
+
+<section class="booking-section section" id="interactive-booking-panel" hidden>
+  <div class="section-head"><div><label>حصص مباشرة عبر Zoom</label><h2>احجز حصتك <span>التفاعلية</span></h2></div><p>اختر المعلم وتفضيلات الحصة. ستُفعّل عملية الحجز وتأكيد المواعيد بعد ربط قاعدة البيانات.</p></div>
+  <div class="booking-layout">
+    <div class="booking-form-card">
+      <div class="booking-step-title"><span>01</span><div><strong>بيانات الحصة</strong><small>حدد المعلم ونوع الحصة</small></div></div>
+      <label for="booking-teacher">المعلم</label>
+      <select id="booking-teacher"><option value="">اختر المعلم</option><option>الأستاذ أسامة التميمي – اللغة العربية</option><option>الدكتور ناصر بطاينة – اللغة الإنجليزية</option><option>الأستاذ مهند يعقوب – اللغة الإنجليزية</option><option>الأستاذ حبيب الله جرار – الرياضيات</option><option>الأستاذ خالد كبارة – الرياضيات</option><option>الأستاذ محمد بدوان – التربية الإسلامية</option><option>الأستاذ محمد بدوان – تاريخ الأردن</option></select>
+      <label for="booking-kind">نوع الحصة</label>
+      <select id="booking-kind"><option value="">اختر نوع الحصة</option><option>فردية – طالب واحد</option><option>جماعية – عدة طلاب</option></select>
+      <label for="booking-duration">مدة الحصة</label><select id="booking-duration"><option>45 دقيقة</option><option>60 دقيقة</option><option>يحددها المعلم</option></select>
+      <label for="booking-whatsapp">رقم واتساب للتواصل</label><input id="booking-whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="مثال: 07XXXXXXXX" aria-describedby="booking-whatsapp-help"><small id="booking-whatsapp-help" class="booking-field-help">أدخل رقم واتساب فعال حتى يتمكن المعلم من التواصل معك لتحديد الموعد.</small>
+      <label for="booking-time">الوقت المفضل</label><select id="booking-time"><option value="">اختر الوقت المفضل</option><option>صباحاً</option><option>بعد الظهر</option><option>مساءً</option></select>
+      <button type="button" class="booking-submit" id="booking-request">متابعة طلب الحجز ←</button>
+      <p class="booking-notice" id="booking-notice" role="status">هذه واجهة مبدئية؛ لا يتم حفظ الحجز أو إرسال طلب فعلي قبل ربط قاعدة البيانات.</p>
+    </div>
+    <div class="booking-info-card"><div class="booking-video-mark">▶</div><h3>حصتك المباشرة مع معلمك</h3><p>بعد تفعيل نظام الحجز، ستتمكن من استعراض المواعيد المتاحة، وتأكيد الحجز، واستلام رابط Zoom من داخل المكتبة.</p><ul><li>اختيار المعلم والمادة</li><li>تحديد الحصة الفردية أو الجماعية</li><li>اختيار الموعد والمدة</li><li>رابط دخول خاص بالحجز</li></ul><span class="booking-coming-soon">الحجز الفعلي قريباً</span></div>
+  </div>
+</section>
+
+<section class="features" id="features"><div class="section">
+<div class="section-head light"><div><label>تجربة تعلّم مختلفة</label><h2>كل ما تحتاجه <span>لتتقدّم</span></h2></div><p>نرتّب لك رحلة التعلّم لتصل إلى المعلومة بسهولة، وتراجعها بثقة.</p></div>
+<div class="feature-grid"><article><b>▤</b><h3>محتوى منظّم</h3><p>انتقل بين المراحل والمواد والدروس بتسلسل واضح.</p></article><article><b>✧</b><h3>تعلّم تفاعلي</h3><p>تجربة مصممة لتشجعك على المشاركة والفهم.</p></article><article><b>✓</b><h3>تدريب ومراجعة</h3><p>اختبر فهمك وثبّت المعلومات مع كل درس.</p></article><article><b>◎</b><h3>واجهة سهلة</h3><p>تصميم مريح يعمل على الحاسوب والهاتف.</p></article></div>
+</div></section>
+<section class="closing section" id="about"><div class="closing-mark">م.</div><div><label>منصة دروس أون لاين</label><h2>المكتبة <span>التفاعلية</span></h2><p>مكتبتك التفاعلية من منصة دروس أون لاين.</p></div><a class="dark-btn" href="#stages">ابدأ الآن ←</a></section>
+
+<section class="grades-section" id="basic-grades" hidden>
+  <div class="section-head">
+    <div><label id="grades-section-kicker">المرحلة الأساسية</label><h2 id="grades-section-title">اختر <span>صفك الدراسي</span></h2></div>
+    <p id="grades-section-description">من الصف الأول الابتدائي حتى الصف العاشر الأساسي، اختر صفك للانتقال إلى محتواه.</p>
+  </div>
+  <div class="grades-grid">
+<a href="#" class="grade-card" data-grade="1" aria-label="الأول الابتدائي">
+      <div class="grade-art"><img src="assets/grades/grade-01.jpg" alt="بطاقة الصف 1"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="2" aria-label="الثاني الابتدائي">
+      <div class="grade-art"><img src="assets/grades/grade-02.jpg" alt="بطاقة الصف 2"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="3" aria-label="الثالث الابتدائي">
+      <div class="grade-art"><img src="assets/grades/grade-03.jpg" alt="بطاقة الصف 3"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="4" aria-label="الرابع الابتدائي">
+      <div class="grade-art"><img src="assets/grades/grade-04.jpg" alt="بطاقة الصف 4"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="5" aria-label="الخامس الابتدائي">
+      <div class="grade-art"><img src="assets/grades/grade-05.jpg" alt="بطاقة الصف 5"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="6" aria-label="السادس الابتدائي">
+      <div class="grade-art"><img src="assets/grades/grade-06.jpg" alt="بطاقة الصف 6"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="7" aria-label="السابع الأساسي">
+      <div class="grade-art"><img src="assets/grades/grade-07.jpg" alt="بطاقة الصف 7"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="8" aria-label="الثامن الأساسي">
+      <div class="grade-art"><img src="assets/grades/grade-08.jpg" alt="بطاقة الصف 8"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="9" aria-label="التاسع الأساسي">
+      <div class="grade-art"><img src="assets/grades/grade-09.jpg" alt="بطاقة الصف 9"></div>
+      </a>
+<a href="#" class="grade-card" data-grade="10" aria-label="العاشر الأساسي (الإعدادي)">
+      <div class="grade-art"><img src="assets/grades/grade-10.jpg" alt="بطاقة الصف 10"></div>
+      </a>
+  </div>
+  <p class="hint" id="grade-hint" aria-live="polite">اختر الصف الذي تدرس فيه.</p>
+</section>
+
+
+<section class="subjects-section" id="first-secondary-subjects" hidden>
+  <div class="section-head">
+    <div><label>الأول الثانوي</label><h2>اختر <span>المادة الدراسية</span></h2></div>
+    <p>خمس مواد دراسية، لكل مادة هويتها البصرية ومساحتها الخاصة داخل المكتبة التفاعلية.</p>
+  </div>
+  <div class="subjects-grid">
+<a href="#" class="subject-card subject-arabic" data-subject="اللغة العربية">
+      <div class="subject-art"><img src="assets/subjects/arabic.jpg" alt="تصميم مادة اللغة العربية"></div>
+      <div class="subject-copy"><span class="subject-tag">لغتي وهويتي</span><h3>اللغة العربية</h3><p>القراءة والنصوص والقواعد والبلاغة</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+
+<a href="#" class="subject-card subject-english" data-subject="اللغة الإنجليزية">
+      <div class="subject-art"><img src="assets/subjects/english.jpg" alt="تصميم مادة اللغة الإنجليزية"></div>
+      <div class="subject-copy"><span class="subject-tag">Language & Communication</span><h3>اللغة الإنجليزية</h3><p>المفردات والقراءة والقواعد والكتابة</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+
+<a href="#" class="subject-card subject-math" data-subject="الرياضيات">
+      <div class="subject-art"><img src="assets/subjects/math.jpg" alt="تصميم مادة الرياضيات"></div>
+      <div class="subject-copy"><span class="subject-tag">فكّر واكتشف</span><h3>الرياضيات</h3><p>المفاهيم الرياضية والتطبيق وحل المسائل</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card subject-islamic" data-subject="التربية الإسلامية">
+      <div class="subject-art"><img src="assets/subjects/islamic.jpg" alt="تصميم مادة التربية الإسلامية"></div>
+      <div class="subject-copy"><span class="subject-tag">قيم ومعرفة</span><h3>التربية الإسلامية</h3><p>المفاهيم والقيم والدروس الإسلامية</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card subject-history" data-subject="تاريخ الأردن">
+      <div class="subject-art"><img src="assets/subjects/history.jpg" alt="تصميم مادة تاريخ الأردن"></div>
+      <div class="subject-copy"><span class="subject-tag">حكاية وطن</span><h3>تاريخ الأردن</h3><p>محطات من تاريخ الأردن وشخصياته وأحداثه</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+  </div>
+  <p class="hint" id="subject-hint" aria-live="polite">اختر المادة التي تريد استعراض محتواها.</p>
+</section>
+
+<section class="teacher-directory" id="first-secondary-teachers" hidden>
+  <div class="section-head"><div><label id="teacher-subject-kicker">الأول الثانوي</label><h2>معلمو <span id="teacher-subject-title">المادة</span></h2></div><p>اختر المعلم للانتقال إلى مكتبته التعليمية ومحتواه.</p></div>
+  <div class="teacher-grid" id="teacher-grid"></div>
+  <p class="hint" id="teacher-hint" aria-live="polite">اختر أحد المعلمين.</p>
+</section>
+<section class="teacher-profile" id="teacher-profile" hidden>
+  <div class="teacher-profile-head"><div class="teacher-avatar" id="teacher-avatar">م</div><div><label>مكتبة المعلم</label><h2 id="teacher-profile-name">اسم المعلم</h2><p id="teacher-profile-subject">المادة الدراسية · الأول الثانوي</p></div></div>
+  <div class="teacher-content-grid" id="teacher-content-grid"></div>
+  <p class="hint" id="teacher-content-hint" aria-live="polite">اختر القسم الذي تريد استعراضه.</p>
+</section>
+<section class="official-books-panel" id="official-books-panel" hidden>
+  <div class="official-books-head">
+    <div><label>الكتب الرسمية</label><h2>الكتاب المدرسي المعتمد</h2><p id="official-books-subtitle">الكتاب الرسمي للمادة الدراسية · الأول الثانوي</p></div>
+    <span class="official-book-mark">▤</span>
+  </div>
+  <div class="official-book-card">
+    <div class="official-book-cover"><span>وزارة التربية والتعليم</span><strong id="official-book-subject">الكتاب المدرسي</strong><small>الأول الثانوي</small></div>
+    <div class="official-book-info"><h3 id="official-book-title">الكتاب الرسمي</h3><p>ستتوفر معاينة الكتاب وتحميل نسخة PDF بعد إضافة ملف الكتاب الرسمي لهذه المادة.</p>
+      <div class="official-book-actions"><button type="button" class="book-action view" disabled>مشاهدة الكتاب</button><button type="button" class="book-action download" disabled>تحميل الكتاب</button></div>
+      <small class="book-file-note">لم يُرفق ملف PDF بعد. أرسل ملفات الكتب الرسمية ليتم ربطها بالزرين.</small>
+    </div>
+  </div>
+  <button type="button" class="book-back" id="official-books-back">← العودة إلى أقسام المعلم</button>
+</section>
+
+<section class="subjects-section second-subjects-section" id="second-secondary-subjects" hidden>
+  <div class="section-head">
+    <div><label>الثاني الثانوي</label><h2>اختر <span>المادة الدراسية</span></h2></div>
+    <p>اثنتا عشرة مادة دراسية، بتصاميم خاصة وهوية موحدة بالأخضر الزمردي والذهبي.</p>
+  </div>
+  <div class="subjects-grid second-subjects-grid">
+<a href="#" class="subject-card second-subject-card" data-second-subject="اللغة العربية المتقدم">
+      <div class="subject-art"><img src="assets/subjects/arabic-advanced.jpg" alt="تصميم مادة اللغة العربية المتقدم"></div>
+      <div class="subject-copy"><h3>اللغة العربية المتقدم</h3><p>لغة وهوية ونحو وبلاغة</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+
+<a href="#" class="subject-card second-subject-card" data-second-subject="اللغة الإنجليزية المتقدم">
+      <div class="subject-art"><img src="assets/subjects/english-advanced.jpg" alt="تصميم مادة اللغة الإنجليزية المتقدم"></div>
+      <div class="subject-copy"><h3>اللغة الإنجليزية المتقدم</h3><p>لغة وتواصل ومفردات وقراءة</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+
+<a href="#" class="subject-card second-subject-card" data-second-subject="الرياضيات المتقدم">
+      <div class="subject-art"><img src="assets/subjects/math-advanced.jpg" alt="تصميم مادة الرياضيات المتقدم"></div>
+      <div class="subject-copy"><h3>الرياضيات المتقدم</h3><p>معادلات وهندسة وتحليل رياضي</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="الفيزياء المتقدم">
+      <div class="subject-art"><img src="assets/subjects/physics-advanced.jpg" alt="تصميم مادة الفيزياء المتقدم"></div>
+      <div class="subject-copy"><h3>الفيزياء المتقدم</h3><p>حركة وطاقة وقوانين وتجارب</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="الكيمياء المتقدم">
+      <div class="subject-art"><img src="assets/subjects/chemistry-advanced.jpg" alt="تصميم مادة الكيمياء المتقدم"></div>
+      <div class="subject-copy"><h3>الكيمياء المتقدم</h3><p>عناصر ومركبات وتفاعلات</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="الأحياء المتقدم">
+      <div class="subject-art"><img src="assets/subjects/biology-advanced.jpg" alt="تصميم مادة الأحياء المتقدم"></div>
+      <div class="subject-copy"><h3>الأحياء المتقدم</h3><p>خلايا ووراثة وأجهزة حيوية</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="الثقافة المالية">
+      <div class="subject-art"><img src="assets/subjects/financial-culture.jpg" alt="تصميم مادة الثقافة المالية"></div>
+      <div class="subject-copy"><h3>الثقافة المالية</h3><p>تخطيط وادخار واستثمار</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="علم النفس والاجتماع">
+      <div class="subject-art"><img src="assets/subjects/psych-soc.jpg" alt="تصميم مادة علم النفس والاجتماع"></div>
+      <div class="subject-copy"><h3>علم النفس والاجتماع</h3><p>الإنسان والسلوك والمجتمع</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="الفلسفة">
+      <div class="subject-art"><img src="assets/subjects/philosophy.jpg" alt="تصميم مادة الفلسفة"></div>
+      <div class="subject-copy"><h3>الفلسفة</h3><p>الفكر والمنطق والأسئلة الكبرى</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="علوم الأرض">
+      <div class="subject-art"><img src="assets/subjects/earth-science.jpg" alt="تصميم مادة علوم الأرض"></div>
+      <div class="subject-copy"><h3>علوم الأرض</h3><p>جيولوجيا ومعادن وكوكب الأرض</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="التربية الإسلامية المتقدم">
+      <div class="subject-art"><img src="assets/subjects/islamic-advanced.jpg" alt="تصميم مادة التربية الإسلامية المتقدم"></div>
+      <div class="subject-copy"><h3>التربية الإسلامية المتقدم</h3><p>قيم ومعارف ومفاهيم إسلامية</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+<a href="#" class="subject-card second-subject-card" data-second-subject="تاريخ العرب والعالم">
+      <div class="subject-art"><img src="assets/subjects/arab-world-history.jpg" alt="تصميم مادة تاريخ العرب والعالم"></div>
+      <div class="subject-copy"><h3>تاريخ العرب والعالم</h3><p>حضارات وأحداث ومحطات تاريخية</p><b>استكشف المادة <span>←</span></b></div>
+    </a>
+  </div>
+  <p class="hint" id="second-subject-hint" aria-live="polite">اختر المادة التي تريد استعراض محتواها.</p>
+</section>
+
+
+<section class="teacher-library-dashboard" id="teacher-library-dashboard" hidden>
+  <div class="teacher-library-hero"><div><label>مساحة المعلم</label><h1>مرحبًا بك في <span>مكتبة المعلم</span></h1><p>مصادر تساعدك في التحضير والتدريس، ومساحة خاصة لتنظيم عملك التعليمي.</p></div><div class="teacher-library-hero-mark">معلّم</div></div>
+  <div class="teacher-library-section-head"><div><label>القسم الأول</label><h2>مكتبة الموارد التعليمية</h2></div><p>اختر نوع المورد الذي تحتاجه للوصول إلى المواد التعليمية.</p></div>
+  <div class="teacher-resource-grid">
+    <button class="teacher-resource-card" data-teacher-resource="التحاضير والخطط اليومية"><span>📝</span><strong>التحاضير والخطط اليومية</strong><small>تحضير الدروس والأهداف والأنشطة وأساليب التقويم</small><b>استعراض الموارد ←</b></button>
+    <button class="teacher-resource-card" data-teacher-resource="الخطط الفصلية والسنوية"><span>📅</span><strong>الخطط الفصلية والسنوية</strong><small>توزيع المنهاج والخطط الزمنية للفصل والعام الدراسي</small><b>استعراض الموارد ←</b></button>
+    <button class="teacher-resource-card" data-teacher-resource="أوراق العمل"><span>📄</span><strong>أوراق العمل</strong><small>أنشطة وتدريبات قابلة للطباعة والاستخدام الصفي</small><b>استعراض الموارد ←</b></button>
+    <button class="teacher-resource-card" data-teacher-resource="بنوك الأسئلة والاختبارات"><span>❖</span><strong>بنوك الأسئلة والاختبارات</strong><small>أسئلة متنوعة ونماذج اختبارات وأدوات تقييم</small><b>استعراض الموارد ←</b></button>
+    <button class="teacher-resource-card" data-teacher-resource="الكتب والأدلة المدرسية"><span>📚</span><strong>الكتب والأدلة المدرسية</strong><small>الكتب الرسمية وأدلة المعلمين والمراجع</small><b>استعراض الموارد ←</b></button>
+    <button class="teacher-resource-card" data-teacher-resource="العروض التقديمية"><span>📊</span><strong>العروض التقديمية</strong><small>عروض ووسائل بصرية لدعم شرح الدروس</small><b>استعراض الموارد ←</b></button>
+    <button class="teacher-resource-card" data-teacher-resource="الدروس والأنشطة التفاعلية"><span>✨</span><strong>الدروس والأنشطة التفاعلية</strong><small>أنشطة رقمية ودروس تفاعلية وأفكار لتفعيل مشاركة الطلبة</small><b>استعراض الموارد ←</b></button>
+    <button class="teacher-resource-card" data-teacher-resource="استراتيجيات التدريس"><span>🎯</span><strong>استراتيجيات التدريس</strong><small>طرائق تدريس وإدارة صف وأنشطة تعلم نشط</small><b>استعراض الموارد ←</b></button>
+  </div>
+  <div class="teacher-library-section-head workspace-heading"><div><label>القسم الثاني</label><h2>مساحة عملي الخاصة</h2></div><p>مساحة تنظيم شخصية للمعلم، قابلة للربط بحسابه وقاعدة البيانات لاحقًا.</p></div>
+  <div class="teacher-workspace-grid">
+    <button class="workspace-card" data-workspace="ملفاتي التعليمية"><span>🗂️</span><strong>ملفاتي التعليمية</strong><small>تنظيم ملفاتك ومواردك الخاصة</small><b>فتح المساحة ←</b></button>
+    <button class="workspace-card" data-workspace="خططي وتحضيراتي"><span>📋</span><strong>خططي وتحضيراتي</strong><small>متابعة التحاضير والخطط التي تعمل عليها</small><b>فتح المساحة ←</b></button>
+    <button class="workspace-card" data-workspace="دروسي"><span>🎥</span><strong>دروسي</strong><small>تنظيم الدروس والأنشطة التي تقدمها</small><b>فتح المساحة ←</b></button>
+    <button class="workspace-card" data-workspace="ملاحظاتي ومهامي"><span>🗒️</span><strong>ملاحظاتي ومهامي</strong><small>تدوين الأفكار والمهام التعليمية</small><b>فتح المساحة ←</b></button>
+  </div>
+  <p class="teacher-prototype-note">هذه نسخة واجهة أولية؛ حفظ الملفات والملاحظات وربط الموارد بحساب المعلم سيتم عند بناء قاعدة البيانات وتسجيل الدخول.</p>
+</section>
+<section class="teacher-library-detail" id="teacher-library-detail" hidden><div class="teacher-detail-head"><div><label id="teacher-detail-kicker">مكتبة الموارد التعليمية</label><h2 id="teacher-detail-title">عنوان القسم</h2><p id="teacher-detail-description">موارد تعليمية للمعلم.</p></div></div><div class="teacher-detail-placeholder"><span>📁</span><h3>المحتوى سيضاف هنا</h3><p>هذه الصفحة جاهزة لاستقبال الملفات والموارد الخاصة بهذا القسم، مثل ملفات PDF وWord والعروض التقديمية.</p></div></section>
+<section class="teacher-workspace-page" id="teacher-workspace-page" hidden><div class="teacher-detail-head"><div><label>مساحة عملي الخاصة</label><h2 id="workspace-page-title">مساحتي</h2><p id="workspace-page-description">نظّم عملك التعليمي في مكان واحد.</p></div></div><div class="workspace-tools">
+<div id="workspace-doc-tools" class="workspace-doc-tools">
+ <div class="workspace-doc-heading"><span>📁</span><div><h3>تنظيم الملفات والأقسام الفرعية</h3><p>أنشئ أقسامًا فرعية داخل هذه المساحة، ثم ارفع في كل قسم ملفات Word أو PDF.</p></div></div>
+ <label for="workspace-folder-name">اسم القسم الفرعي</label>
+ <div class="workspace-folder-create"><input id="workspace-folder-name" type="text" placeholder="مثال: الفصل الأول أو أوراق العمل"><button type="button" id="workspace-folder-add">إنشاء قسم فرعي</button></div>
+ <div id="workspace-folder-list" class="workspace-folder-list"><p class="teacher-empty-note">لم تنشئ أقسامًا فرعية بعد.</p></div>
+ <div id="workspace-folder-files" class="workspace-folder-files" hidden>
+  <h4 id="workspace-active-folder-title">ملفات القسم</h4>
+  <label for="workspace-document-upload">رفع ملفات Word أو PDF</label>
+  <input id="workspace-document-upload" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" multiple>
+  <p class="video-url-help">يمكنك اختيار ملف واحد أو عدة ملفات. الملفات تظهر في القسم الذي اخترته.</p>
+  <div id="workspace-document-list" class="workspace-document-list"></div>
+ </div>
+</div>
+<div id="workspace-notes-tools"><label for="workspace-note-title">عنوان الملاحظة أو المهمة</label><input id="workspace-note-title" type="text" placeholder="اكتب عنوانًا مختصرًا"><label for="workspace-note-body">التفاصيل</label><textarea id="workspace-note-body" rows="4" placeholder="اكتب ملاحظاتك أو تفاصيل المهمة هنا..."></textarea><button type="button" id="workspace-local-save">إضافة إلى قائمة المعاينة</button><div id="workspace-local-list" class="workspace-local-list"></div></div><div id="teacher-video-tools" class="teacher-video-tools" hidden>
+<div class="video-tools-heading"><span>🎬</span><div><h3>تنظيم دروسي وحصصي</h3><p>أنشئ أقسامًا رئيسة وأقسامًا فرعية متداخلة بلا حد ثابت للمستويات، ثم أضف الدروس والفيديوهات والاختبارات داخل أي مستوى.</p></div></div>
+<div class="teacher-category-builder"><h4>١. إنشاء قسم رئيس</h4><label for="teacher-main-section-title">اسم القسم الرئيس</label><input id="teacher-main-section-title" type="text" placeholder="مثال: الفصل الأول – النحو"><button type="button" id="teacher-main-section-add">إنشاء القسم الرئيس</button><p id="teacher-section-feedback" class="video-feedback" aria-live="polite"></p><div id="teacher-main-sections" class="teacher-main-sections"></div></div>
+<div id="teacher-subsection-panel" class="teacher-subsection-panel" hidden><h4 id="teacher-selected-main-title">الأقسام الفرعية</h4><p>يمكنك إنشاء أقسام فرعية داخل هذا القسم، ثم التفرع إلى مستويات أخرى حسب تنظيم المادة.</p><div class="subsection-create-row"><input id="teacher-subsection-title" type="text" placeholder="اسم القسم الفرعي"><button type="button" id="teacher-subsection-add">إضافة قسم داخل المستوى الحالي</button></div><div id="teacher-subsections-list" class="teacher-subsections-list"></div></div>
+<div id="teacher-subsection-content" class="teacher-subsection-content" hidden><h4 id="teacher-selected-sub-title">محتوى القسم</h4><div class="lesson-kind-row"><label for="teacher-lesson-kind">نوع المحتوى</label><select id="teacher-lesson-kind"><option value="video">فيديو مسجل</option><option value="class">حصة تفاعلية / لقاء مباشر</option><option value="quiz-builder">اختبار – بناء اختبار على الموقع</option><option value="quiz-link">اختبار – رابط اختبار خارجي</option></select></div><label for="teacher-video-title">عنوان الدرس أو الحصة</label><input id="teacher-video-title" type="text" placeholder="مثال: شرح الوحدة الأولى"><div id="teacher-video-source-fields"><label for="teacher-video-provider">مصدر الفيديو</label><select id="teacher-video-provider"><option value="youtube">يوتيوب</option><option value="drive">Google Drive</option><option value="vimeo">Vimeo</option></select></div>
+<div id="teacher-external-url-fields"><label for="teacher-video-url">رابط الفيديو أو الحصة أو الاختبار</label><input id="teacher-video-url" type="url" dir="ltr" placeholder="https://..."><p class="video-url-help">تأكد من ضبط صلاحية مشاركة الرابط حتى يتمكن الطلاب من الدخول.</p></div>
+<div id="teacher-quiz-builder" class="teacher-quiz-builder" hidden>
+ <h4>بناء اختبار جديد</h4><p>أضف أسئلة الاختبار وحدد الإجابة الصحيحة. ستظهر الأسئلة للطلاب ضمن هذا القسم.</p>
+ <label for="teacher-quiz-question">نص السؤال</label><textarea id="teacher-quiz-question" rows="3" placeholder="اكتب السؤال هنا"></textarea>
+ <label for="teacher-quiz-question-type">نوع السؤال</label><select id="teacher-quiz-question-type"><option value="mcq">اختيار من متعدد</option><option value="truefalse">صح أو خطأ</option><option value="short">إجابة قصيرة</option></select>
+ <div id="teacher-quiz-options-area"><label>الخيارات (اكتب خيارًا في كل سطر)</label><textarea id="teacher-quiz-options" rows="4" placeholder="الخيار الأول&#10;الخيار الثاني&#10;الخيار الثالث&#10;الخيار الرابع"></textarea></div>
+ <label for="teacher-quiz-correct">الإجابة الصحيحة</label><input id="teacher-quiz-correct" type="text" placeholder="اكتب الإجابة الصحيحة كما تظهر ضمن الخيارات">
+ <button type="button" id="teacher-quiz-add-question">إضافة السؤال إلى الاختبار</button><p id="teacher-quiz-feedback" class="video-feedback" aria-live="polite"></p><div id="teacher-quiz-question-list" class="teacher-quiz-question-list"></div>
+ <button type="button" id="teacher-quiz-finish" class="teacher-quiz-finish">حفظ الاختبار وإضافته إلى القسم</button>
+</div>
+<button type="button" id="teacher-video-add">إضافة المحتوى إلى القسم</button><p id="teacher-video-feedback" class="video-feedback" aria-live="polite"></p><div id="teacher-video-list" class="teacher-video-list"></div></div>
+<p class="teacher-prototype-note">هذه معاينة محلية مؤقتة؛ لن تبقى الأقسام والروابط بعد إغلاق الصفحة. سنضيف الحفظ الدائم وربطها بحساب المعلم عند إنشاء قاعدة البيانات.</p></div></div></section>
+
+
+
+<section class="expression-correction-panel" id="expression-correction-panel" hidden>
+  <div class="section-head">
+    <div><label>مهارة الكتابة</label><h2>تصحيح <span>التعبير</span></h2></div>
+    <p>اختر اللغة التي تريد تصحيح التعبير فيها.</p>
+  </div>
+  <div class="expression-language-grid">
+    <button type="button" class="expression-language-card" data-expression-language="اللغة العربية">
+      <span class="expression-language-symbol">أ</span>
+      <span class="expression-language-name">اللغة العربية</span>
+      <span class="expression-language-desc">كتابة التعبير العربي ومراجعته</span>
+      <span class="expression-language-action">ابدأ <b>←</b></span>
+    </button>
+    <button type="button" class="expression-language-card" data-expression-language="اللغة الإنجليزية">
+      <span class="expression-language-symbol">A</span>
+      <span class="expression-language-name">اللغة الإنجليزية</span>
+      <span class="expression-language-desc">كتابة التعبير الإنجليزي ومراجعته</span>
+      <span class="expression-language-action">ابدأ <b>←</b></span>
+    </button>
+  </div>
+  <p class="expression-selection-hint" id="expression-selection-hint" aria-live="polite">قسم تصحيح التعبير يقتصر على اللغة العربية واللغة الإنجليزية فقط.</p>
+</section>
+
+
+</main>
+<footer><span>© <span id="year"></span> المكتبة التفاعلية</span><span>صُنع لرحلتك التعليمية <b>✦</b></span></footer>
+<script src="student-content-published.js"></script>
+<script src="script.js"></script>
+<section class="section content-detail-page" id="content-detail-page" hidden>
+  <div class="section-head"><div><label id="content-detail-kicker">المكتبة التفاعلية</label><h2 id="content-detail-title">القسم</h2></div></div>
+  <div class="content-detail-message" id="content-detail-message">سيتم إضافة المحتوى هنا.</div>
+</section>
+<style>
+[hidden]{display:none!important}
+.page-navigation{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:18px;padding:12px max(5%,calc((100% - 1160px)/2));background:rgba(255,255,255,.96);border-bottom:1px solid #e4ece6;backdrop-filter:blur(10px)}
+.page-back-button{border:0;border-radius:10px;background:#075b46;color:#fff;padding:11px 18px;font:700 14px Cairo,sans-serif;cursor:pointer}
+#page-breadcrumb{color:#b98b3f;font:600 13px Cairo,sans-serif}
+.content-detail-message{padding:28px;border:1px solid #dce9df;border-radius:18px;background:#f8fbf8;color:#45645a;line-height:2}
+
+.teacher-video-tools{margin-top:24px;padding:24px;border:1px solid #d8e8dd;border-radius:18px;background:linear-gradient(145deg,#fff,#f5faf6)}
+.video-tools-heading{display:flex;align-items:center;gap:14px;margin-bottom:20px}.video-tools-heading>span{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#e8f3ec;font-size:25px}.video-tools-heading h3{margin:0;color:#075b46;font-size:21px}.video-tools-heading p{margin:4px 0 0;color:#6e8277;font-size:13px}
+.teacher-video-tools label{display:block;margin:14px 0 7px;color:#075b46;font-weight:700}.teacher-video-tools input,.teacher-video-tools select{width:100%;box-sizing:border-box;border:1px solid #d5e4d9;border-radius:10px;padding:13px 14px;background:#fff;font:inherit;color:#173f34}.teacher-video-tools input:focus,.teacher-video-tools select:focus{outline:2px solid #d8b35e;outline-offset:1px}.video-url-help{font-size:12px;color:#788b80}.teacher-video-tools button{margin-top:12px;border:0;border-radius:10px;background:#075b46;color:#fff;padding:13px 20px;font:700 15px inherit;cursor:pointer}.video-feedback{min-height:20px;font-size:13px;color:#a45c16}.teacher-video-list{display:grid;gap:10px;margin-top:18px}.teacher-quiz-builder{margin:16px 0;padding:18px;border:1px solid #d8e8dd;border-radius:14px;background:#f7faf7}.teacher-quiz-builder h4{color:#075b46;margin:0 0 8px}.teacher-quiz-builder textarea{width:100%;box-sizing:border-box;border:1px solid #d5e4d9;border-radius:10px;padding:12px;font:inherit;resize:vertical}.teacher-quiz-question-list{display:grid;gap:8px;margin:12px 0}.teacher-quiz-question{background:#fff;border:1px solid #dce9df;border-radius:10px;padding:10px}.teacher-quiz-finish{background:#b27d27!important}.teacher-quiz-builder [hidden]{display:none!important}.teacher-video-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px;border:1px solid #dce9df;border-radius:12px;background:#fff}.teacher-video-item strong{display:block;color:#075b46}.teacher-video-item small{color:#71847a}.teacher-video-item a{color:#b27d27;font-weight:700;text-decoration:none;white-space:nowrap}
+
+
+.workspace-doc-tools{padding:20px;border:1px solid #dce9df;border-radius:15px;background:linear-gradient(145deg,#fff,#f8fbf8);display:flex;flex-direction:column;gap:12px;margin-bottom:12px}.workspace-doc-heading{display:flex;align-items:center;gap:12px;margin-bottom:5px}.workspace-doc-heading>span{width:44px;height:44px;border-radius:12px;background:#edf5ef;display:grid;place-items:center;font-size:23px}.workspace-doc-heading h3{margin:0;color:#075b46;font-size:17px}.workspace-doc-heading p{margin:5px 0 0;color:#718178;font-size:12px;line-height:1.8}.workspace-folder-create{display:flex;gap:10px;align-items:center}.workspace-folder-create input{flex:1;min-width:0}.workspace-folder-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.workspace-folder-card{border:1px solid #dce9df;border-radius:12px;background:#fff;padding:13px;text-align:right;direction:rtl;cursor:pointer;color:#075b46;display:flex;flex-direction:column;gap:7px}.workspace-folder-card.active{border-color:#c69a42;background:#fffaf0}.workspace-folder-card small{color:#718178}.workspace-folder-files{padding:16px;border-radius:12px;background:#f7faf7;border:1px solid #e1ebe3}.workspace-folder-files h4{margin:0 0 12px;color:#075b46}.workspace-folder-files input[type=file]{background:#fff}.workspace-document-list{display:grid;gap:8px;margin-top:12px}.workspace-document-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 13px;background:#fff;border:1px solid #e1ebe3;border-radius:10px}.workspace-document-item strong{font-size:13px;color:#16483c;overflow-wrap:anywhere}.workspace-document-item small{display:block;color:#718178;font-size:11px;margin-top:4px}.workspace-document-item a{color:#a17b36;font-weight:800;font-size:12px;white-space:nowrap}.workspace-folder-create button{align-self:auto!important;white-space:nowrap}.workspace-doc-tools [hidden]{display:none!important}@media(max-width:600px){.workspace-folder-create,.workspace-document-item{align-items:stretch;flex-direction:column}.workspace-folder-create button{width:100%}}
+
+.student-progress-panel{display:grid;gap:10px;padding:17px 18px;border:1px solid #dce9df;border-radius:15px;background:linear-gradient(135deg,#f5faf6,#fff);margin:0 0 14px}.student-progress-panel.compact{margin:0 0 16px;padding:13px}.student-progress-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#075b46}.student-progress-top strong{font-size:15px}.student-progress-top b{color:#a17b36;font-size:20px}.student-progress-track{height:11px;overflow:hidden;border-radius:20px;background:#e6eee8}.student-progress-track span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#087653,#b28a43);transition:width .25s ease}.student-progress-details{color:#718178;font-size:12px}.student-progress-panel .student-resume-lesson{justify-self:start;margin:2px 0 0;background:#b28a43}.student-player-sidebar .student-progress-panel{margin-bottom:16px}
+.student-lesson-tree{display:grid;gap:12px;margin-top:18px}.student-tree-card{display:grid;gap:9px;padding:16px;border:1px solid #dce9df;border-radius:14px;background:#fff}.student-tree-card strong{color:#075b46}.student-tree-card button,.student-tree-back{justify-self:start;border:0;border-radius:9px;background:#075b46;color:#fff;padding:9px 14px;font:700 13px inherit;cursor:pointer}.student-tree-card a{display:block;color:#9b742e;text-decoration:none;font-weight:700;padding:7px 0;border-top:1px solid #edf1ed}.student-tree-back{background:#b28a43}
+
+.student-player-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start;margin-top:16px;direction:rtl}
+.student-player-main,.student-player-sidebar{min-width:0;padding:18px;border:1px solid #dce9df;border-radius:16px;background:#fff}
+.student-player-heading h3{margin:0;color:#075b46;font-size:21px}.student-player-heading p{margin:5px 0 14px;color:#788b80;font-size:12px}
+.student-video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:13px;background:#10251e}
+.student-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.student-player-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.student-player-actions button,.student-resume-lesson{border:0;border-radius:9px;background:#075b46;color:#fff;padding:11px 15px;font:700 13px Cairo,sans-serif;cursor:pointer}
+.student-player-actions button:disabled{opacity:.4;cursor:not-allowed}.student-player-actions .student-mark-complete{background:#b28a43}.student-player-actions .student-mark-complete.is-complete{background:#287b55}
+.student-player-sidebar h3{margin:0;color:#075b46}.student-player-count{margin:4px 0 12px;color:#788b80;font-size:12px}
+.student-player-lesson-list{display:grid;gap:7px;max-height:470px;overflow:auto}
+.student-player-lesson{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:right;border:1px solid #e2ebe4;border-radius:9px;background:#fbfdfb;padding:10px;color:#234b3e;cursor:pointer;font:600 12px Cairo,sans-serif}
+.student-player-lesson.active{border-color:#b28a43;background:#fff9ec}.student-player-lesson small{white-space:nowrap;color:#9b762f}
+.student-player-attachments{display:grid;gap:8px;margin-top:18px;padding-top:14px;border-top:1px solid #e5eee7}.student-player-attachments h4{margin:0;color:#075b46}.student-player-attachments a{color:#9b762f;font-weight:700;text-decoration:none}
+.student-resume-lesson{margin:0 0 12px;background:#b28a43}
+@media(max-width:760px){.student-player-layout{grid-template-columns:1fr}.student-player-sidebar{order:2}.student-player-lesson-list{max-height:300px}.student-player-main{order:1}.student-player-actions button{flex:1}}
+</style>
+</body></html>
